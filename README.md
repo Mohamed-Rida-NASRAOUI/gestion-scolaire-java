@@ -219,10 +219,6 @@ Parcours conseillé pour la démonstration : menu 8 → `ELV001` → trimestre 1
 * Le rôle d'un élève (ordinaire, délégué, suppléant) est choisi à la création ; il n'y a pas de menu pour le changer
   ensuite (il faudrait recréer l'élève). C'est la contrepartie de la modélisation par héritage demandée.
 * Pas de suppression de personnes, de classes ou de notes, ni de modification d'une note déjà saisie.
-* Les tests sont un lanceur maison, pas du JUnit (téléchargement de JUnit impossible dans l'environnement de
-  développement) ; la conversion en JUnit 5 est directe (une méthode `@Test` par scénario).
+* Les tests sont un lanceur maison, pas du JUnit ; la conversion en JUnit 5 est directe (une méthode `@Test` par scénario).
 * Affichage des accents : la console est configurée en UTF-8. Sous Windows, si les accents s'affichent mal en dehors
   d'IntelliJ, lancer `chcp 65001` avant `java`.
-* Les fichiers de configuration IntelliJ (`ecole.iml`, `.idea/`) sont écrits à la main et n'ont pas pu être essayés dans
-  IntelliJ lors du développement (le code, lui, a été compilé et testé avec un JDK 21). S'il ne s'ouvre pas comme attendu,
-  suivre l'étape 3 du §3.
